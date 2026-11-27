@@ -58,6 +58,17 @@ layout: default
 
 <p><br></p>
 
+#### Affiliation
+
+<!-- <p style="text-align: justify; margin-left: 60px;"> -->
+&emsp; [The Innovation Growth Lab (IGL) Research Network](https://www.innovationgrowthlab.org/about/research-network), 2026-present, Member. <br>
+
+<!-- </p> -->
+
+
+
+<p><br></p>
+
 #### Education
 
 <!-- <p style="text-align: justify; margin-left: 60px;"> -->
